@@ -113,3 +113,16 @@ Create predefined instructions template with initial parameter values:
 Interactive help for instructions:
 
 ![field-editor-help](https://cloud.githubusercontent.com/assets/2825175/20781720/abf88a1a-b7b7-11e6-8dd1-93d64a179c69.png)
+
+## Import parameters from simple configuration mode:
+
+It is easy to export parameters from simple configuration mode to Advanced(Packet Editor + Field Engine).
+
+![screen shot 2016-12-16 at 12 36 44 pm](https://cloud.githubusercontent.com/assets/2825175/21252863/f5caead0-c38c-11e6-8c8a-9860ba7f372b.png)
+
+![screen shot 2016-12-16 at 12 37 49 pm](https://cloud.githubusercontent.com/assets/2825175/21252864/f5ec5896-c38c-11e6-8c0b-074a9cfb78e6.png)
+
+![screen shot 2016-12-16 at 12 38 03 pm](https://cloud.githubusercontent.com/assets/2825175/21252865/f60e6e72-c38c-11e6-9970-7810615a788e.png)
+
+![screen shot 2016-12-16 at 12 38 23 pm](https://cloud.githubusercontent.com/assets/2825175/21252866/f60f62c8-c38c-11e6-865d-b576cca16efe.png)
+
