@@ -7,23 +7,14 @@
     * Start VM and connect via ssh: `ssh -p 3022 trex@127.0.0.1`  (password: trex)
     * Update TRex to the latest release
 ```
-    cd /home/trex/
+    cd /opt/trex/
     wget --no-cache http://trex-tgn.cisco.com/trex/release/latest
     tar -xzvf latest
 ```
-* Run TRex server: `(cd /home/trex/v2.* ; sudo ./t-rex-64 -i )`
+* Run TRex server: `(cd /opt/trex/v2.* ; sudo ./t-rex-64 -i )`
 
 ## Scapy server
-* Connect to trex VM via ssh: `ssh -p 3022 trex@127.0.0.1`
-* Get latest version of a Scapy Service:
-```
-sudo yum install -y git
-git clone --branch field_engine_support https://github.com/kisel/trex-core.git /home/trex/trex-core
-```
-* Run scapy server:
-```
-(cd /home/trex/trex-core/scripts/automation/trex_control_plane/stl/services/scapy_server && python scapy_zmq_server.py -v )
-```
+Since version v2.14 trex-core runs scapy_server automatically on the same host, but on port 4507. 
 
 ## Trex Stateless GUI
 Download latest release from [https://github.com/kisel/trex-stateless-gui/releases](https://github.com/kisel/trex-stateless-gui/releases)
