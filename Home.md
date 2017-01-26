@@ -1,4 +1,5 @@
 ## Trex VM/Scapy server
+The fastest and easiest way to run Statelss GUI is install TRex localy into VirtualBox. Here is a step by step installation instruction:
 * Install VM using this [manual](https://trex-tgn.cisco.com/trex/doc/trex_vm_manual.html)
 * Configure VM:
     * Open VM Settings -> Network -> Advanced -> Port forwarding
