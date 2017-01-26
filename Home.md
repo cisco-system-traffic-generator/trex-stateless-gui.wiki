@@ -105,7 +105,7 @@ Interactive help for instructions:
 
 ![field-editor-help](https://cloud.githubusercontent.com/assets/2825175/20781720/abf88a1a-b7b7-11e6-8dd1-93d64a179c69.png)
 
-## Import parameters from simple configuration mode:
+## Automatically import parameters from simple configuration mode:
 
 It is easy to export parameters from simple configuration mode to Advanced(Packet Editor + Field Engine).
 
