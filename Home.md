@@ -17,7 +17,7 @@
 Since version v2.14 trex-core runs scapy_server automatically on the same host, but on port 4507. 
 
 ## Trex Stateless GUI
-Download latest release from [https://github.com/kisel/trex-stateless-gui/releases](https://github.com/kisel/trex-stateless-gui/releases)
+Download latest release from [https://github.com/cisco-system-traffic-generator/trex-stateless-gui/releases](https://github.com/cisco-system-traffic-generator/trex-stateless-gui/releases)
 
 You can use Mac/Windows installer (dmg/exe files)
 
