@@ -26,17 +26,17 @@ You can use Mac/Windows installer (dmg/exe files)
 You can find embedded packet editor in a build/edit stream dialogs
 ![packet editor standalone app screenshot](https://raw.githubusercontent.com/kisel/trex-packet-editor-gui/master/docs/trex-packet-editor-main-dlg.png)
 
-### Appending new layer
+#### Appending new layer
 You can select available(suggested) layers, or type any layer you want to produce a malformed structure.
 Click on a append field and start typing - autocompletion will show all available variants without restrictions.
 ![append-new-layer](https://cloud.githubusercontent.com/assets/891863/20344639/2419dc76-ac26-11e6-90c1-0b0f8f90074f.png)
 
-### Moving and deleting layers
+#### Moving and deleting layers
 Packet editor is flexible and uses [Scapy](https://github.com/secdev/scapy) to build packets. It allows to create malformed packets, and shows a warning(red label on a layer name).
 You can move and remove any layer(except Ether) by the right-click on the layer title
 ![incorrect-layer-structure-and-menu](https://cloud.githubusercontent.com/assets/891863/20344994/bb302b5a-ac27-11e6-8f5d-9c93ef8d2b7e.png)
 
-### Menu and Toolbar
+#### Menu and Toolbar
 You can use menu, hotkeys and the toolbar to use the following features:
 - create a new packet
 - create a new packet from the template
@@ -47,7 +47,7 @@ You can use menu, hotkeys and the toolbar to use the following features:
 
 Menu is not available in the embeded mode
 
-### Payload generator
+#### Payload generator
 Payload generator can append Random or template bytes to any layer
 You have following options:
 
@@ -62,7 +62,7 @@ You can upload a binary file as a payload
 Use "random ascii/bytes" option to generate random payloads of printable characters or any bytes.
 ![payload-generator-bytes-packet-size](https://cloud.githubusercontent.com/assets/891863/20345481/f640c8ba-ac29-11e6-9b93-94f38fdfced2.png)
 
-### Binary viewer
+#### Binary viewer
 At any time you can see the binary representation of a network packet you've created.
 Click on a field to highlight corresponding packet bytes in a binary viewer
 
@@ -71,7 +71,7 @@ Click on a field to highlight corresponding packet bytes in a binary viewer
 ![binary-viewer-text-payload](https://cloud.githubusercontent.com/assets/891863/20345855/9f3d04be-ac2b-11e6-953e-68052ed6e44d.png)
 
 
-### Field engine
+#### Field engine
 ![field-editor](https://cloud.githubusercontent.com/assets/2825175/20781437/3d077488-b7b5-11e6-8012-8001fffc1517.png)
 
 List of supported instructions
@@ -106,7 +106,7 @@ Interactive help for instructions:
 
 ![field-editor-help](https://cloud.githubusercontent.com/assets/2825175/20781720/abf88a1a-b7b7-11e6-8dd1-93d64a179c69.png)
 
-## Automatically import parameters from simple configuration mode:
+#### Automatically import parameters from simple configuration mode
 
 It is easy to export parameters from simple configuration mode to Advanced(Packet Editor + Field Engine).
 
@@ -118,3 +118,87 @@ It is easy to export parameters from simple configuration mode to Advanced(Packe
 
 ![screen shot 2016-12-16 at 12 38 23 pm](https://cloud.githubusercontent.com/assets/2825175/21252866/f60f62c8-c38c-11e6-865d-b576cca16efe.png)
 
+### Dashboard
+
+Dashboard is active only if the TRex Stateless GUI connected to the TRex server.
+You can open it from the Stats menu or by click on the dashboard icon in top-right corner of the main window.
+
+![trex-main-open-dashboard](https://cloud.githubusercontent.com/assets/11919839/25692272/6ae89ba4-30cb-11e7-80f5-c732f06054de.png)
+
+#### Global statistics
+
+At the top of the dashboard you can see global TRex statistics.
+Global statistics contains ten panels which represents main TRex statistics.
+Four of them have an color indicator which is green if value is good and red if it is not.
+It are "CPU", "Rx CPU", "Drop Rate" and "Queue Full".
+For the "CPU" and "Rx CPU" a good value threshold is 85%, for the "Drop Rate" and "Queue Full" it is 0.
+
+#### Ports statistics table
+
+Ports statistics table represents total information about all selected ports and detail information about each of it.
+Here is two rows which have color indicator with good value threshold equals to 0.
+It are oerrors and ierrors.
+
+![trex-dashboard-ports](https://cloud.githubusercontent.com/assets/11919839/25692266/6ac74b20-30cb-11e7-8bc2-f20f7ef08084.png)
+
+#### Ports filter
+
+On the left side of the dashboard you can see the filter panel.
+
+You can filter statistics by selection the port owner(All, My).
+
+![trex-dashboard-ports-owner-my](https://cloud.githubusercontent.com/assets/11919839/25692271/6acd4368-30cb-11e7-82ab-43c6b7b8e71f.png)
+
+Or you can select specific ports.
+
+![trex-dashboard-ports-selection](https://cloud.githubusercontent.com/assets/11919839/25692269/6aca8a10-30cb-11e7-8110-ca52950caf8d.png)
+
+#### Streams statistics table
+
+Streams statistics table represents detail information about active streams.
+
+![trex-dashboard-streams](https://cloud.githubusercontent.com/assets/11919839/25692267/6ac899e4-30cb-11e7-8a58-ff7740b4caa0.png)
+
+#### Streams count filter
+
+At the bottom of the filter panel you can specify count of streams which you want to see.
+ 
+![trex-dashboard-streams-count](https://cloud.githubusercontent.com/assets/11919839/25692270/6acbfa26-30cb-11e7-9573-39cf15ee256b.png)
+
+#### Latency window table
+
+Latency window table represents detail information about the last ten temporary max latencies, jitter, max latency, avg latency and common information about the errors.
+Errors row has color indicator with good value threshold equals to 0.
+ 
+![trex-dashboard-latency-window](https://cloud.githubusercontent.com/assets/11919839/25692268/6ac8822e-30cb-11e7-969d-542939525020.png)
+
+#### Latency histogram table
+
+Latency window table represents detail information about the latencies and errors.
+All error rows have color indicator with good value threshold equals to 0.
+
+![trex-dashboard-latency-histogram](https://cloud.githubusercontent.com/assets/11919839/25692262/6aa357b0-30cb-11e7-91d4-f0d73999371b.png)
+
+#### Charts
+
+Charts view represents graphical information about the streams and latencies.
+
+![trex-dashboard-charts](https://cloud.githubusercontent.com/assets/11919839/25692264/6aa6983a-30cb-11e7-9d27-4729ac1dcfa5.png)
+
+You can choose charts interval.
+
+![trex-dashboard-charts-interval](https://cloud.githubusercontent.com/assets/11919839/25692260/6aa2bf12-30cb-11e7-8543-a6765843f10f.png)
+
+You can choose layout to see more charts at the same time.
+
+![trex-dashboard-charts-layout](https://cloud.githubusercontent.com/assets/11919839/25692261/6aa2ffb8-30cb-11e7-83d3-4ebd1398792e.png)
+
+You can click on the chart to select it type.
+
+![trex-dashboard-charts-selector](https://cloud.githubusercontent.com/assets/11919839/25692263/6aa3bbb0-30cb-11e7-8f9f-68c92354aa04.png)
+
+#### Clear
+
+Clear button provides ability to reset statistics.
+
+![trex-dashboard-clear](https://cloud.githubusercontent.com/assets/11919839/25692265/6aa86ed0-30cb-11e7-8d9a-df7ad9eef136.png)
