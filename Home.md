@@ -202,3 +202,10 @@ You can click on the chart to select it type.
 Clear button provides ability to reset statistics.
 
 ![trex-dashboard-clear](https://cloud.githubusercontent.com/assets/11919839/25692265/6aa86ed0-30cb-11e7-8d9a-df7ad9eef136.png)
+
+
+![Port Attributes] (https://cloud.githubusercontent.com/assets/2825175/25737935/93aaad6e-31a4-11e7-8d27-b51b3dd3d8c2.png)
+
+![Port Layer Configuration](https://cloud.githubusercontent.com/assets/2825175/25737934/93a7f344-31a4-11e7-8ca6-887be2edd4d5.png)
+
+![Port Hardware Counters](https://cloud.githubusercontent.com/assets/2825175/25737936/93abb1fa-31a4-11e7-80d9-601c114a6307.png)
