@@ -204,8 +204,18 @@ Clear button provides ability to reset statistics.
 ![trex-dashboard-clear](https://cloud.githubusercontent.com/assets/11919839/25692265/6aa86ed0-30cb-11e7-8d9a-df7ad9eef136.png)
 
 
-![Port Attributes] (https://cloud.githubusercontent.com/assets/2825175/25737935/93aaad6e-31a4-11e7-8d27-b51b3dd3d8c2.png)
+### Port management
+#### Port attributes
+Port attributes tab displays detailed port information and provides capabilities to modify port attributes such as Multicast, Promiscuous, Flow control and others. Also it is possible to control port's service mode right from the GUI.
+
+![Port Attributes](https://cloud.githubusercontent.com/assets/2825175/25737935/93aaad6e-31a4-11e7-8d27-b51b3dd3d8c2.png)
+
+#### Layer mode configuration
+Now you can easy configure port in L2 or L3 mode with automatic ARP resolution. Also you can ping hosts with properly configured L3 mode.
 
 ![Port Layer Configuration](https://cloud.githubusercontent.com/assets/2825175/25737934/93a7f344-31a4-11e7-8ca6-887be2edd4d5.png)
+
+#### Hardware counters
+If you have real NIC you probably need to see hardware counters for debugging purposes or any other matters. By default non-zero counters is visible. If you need to find certain counter you can specify it's name in the filter and pin interested one and see the value despite on filter options.
 
 ![Port Hardware Counters](https://cloud.githubusercontent.com/assets/2825175/25737936/93abb1fa-31a4-11e7-80d9-601c114a6307.png)
