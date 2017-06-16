@@ -220,3 +220,42 @@ It is easy to export parameters from simple configuration mode to Advanced(Packe
 ![screen shot 2016-12-16 at 12 38 03 pm](https://cloud.githubusercontent.com/assets/2825175/21252865/f60e6e72-c38c-11e6-9970-7810615a788e.png)
 
 ![screen shot 2016-12-16 at 12 38 23 pm](https://cloud.githubusercontent.com/assets/2825175/21252866/f60f62c8-c38c-11e6-865d-b576cca16efe.png)
+
+## Build a Native App
+
+This section describes how to build a native application bundle (EXE for Windows and DMG for Mac).
+
+1. `mvn clean jfx:native` (generates the native packaging using Maven).
+2. Look for the the installer, DMG, or EXE in `(project)\target\jfx\native`.
+
+This will build an installer for whatever platform you are building on. Building on a Mac will produce a Mac app. Building on a Windows PC will produce a Windows app.
+
+## Building a Windows Installer and Native Application EXE
+
+Building a Mac DMG or Windows EXE works straight of the box. However, Windows requires either WiX for MSI creation or Inno Setup for an EXE-based installer (both install an EXE for the JavaFX application along with a packaged JRE).
+
+Both don't need to be installed, just whichever one gets you to your desired installer format.
+
+### Build an EXE Installer with Inno Setup
+
+Follow the steps below to create an EXE-based installer with Inno Setup and the JavaFX Maven plugin.
+
+1. Download from [Inno Setup's site](http://www.jrsoftware.org/isinfo.php)
+2. Install it (I defaulted most of the installation options)
+3. Add `C:\Program Files (x86)\Inno Setup 5` to your system `Path` variable.
+
+Once done, run `mvn jfx:native` to create an EXE based installer at `(project)\target\jfx\native`.
+
+By running the EXE installer, it installs the JavaFX application to the user's local app data folder, as well as an uninstaller entry in the `Programs and Features` control panel. The application is also launched immediately following installation.
+
+### Build an MSI with WiX
+
+To install WiX and have the JavaFX Maven plugin use it during a build, do the following:
+
+1. Download from [WiX's site](http://wixtoolset.org/)
+2. Install it.
+3. Add `C:\Program Files (x86)\WiX Toolset v3.10\bin` to your system `Path` variable.
+
+Once that is complete, `mvn jfx:native` will create an MSI file in `(project)\target\jfx\native\bundles`.
+
+Running the MSI installs the application to `C:\Program Files (x86)\(project name)` without prompt. Additionally, it creates an uninstaller listing in the `Programs and Features` control panel.
