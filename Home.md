@@ -124,6 +124,25 @@ If you have real NIC you probably need to see hardware counters for debugging pu
 
 ![Port Hardware Counters](https://cloud.githubusercontent.com/assets/2825175/25737936/93abb1fa-31a4-11e7-80d9-601c114a6307.png)
 
+### Packet Capture
+User can monitor activity on TRex ports without connecting to the TRex console. It is very useful capability which completes full lifecycle of traffic generation. Create streams -> Combine them into a profile and specify bandwidth/rate etc -> Start Traffic -> Verify the results.
+
+#### Monitor
+The are two ways to see captured packets in realtime. The first one is use simple TRex GUI. And the second one is launch monitoring in Wireshark.
+
+![capture_monitor_compressed](https://user-images.githubusercontent.com/2825175/29270537-853ddda6-8121-11e7-9948-80da7e5f47df.gif)
+
+Similar to Wireshark TRex GUI also can show detailed packet information.
+
+![packet_viewer](https://user-images.githubusercontent.com/2825175/29270574-b3c6023e-8121-11e7-86e2-c2bda876ba8e.png)
+
+#### Record
+
+Another useful feature is record packets and save them as PCAP file later.
+
+![capture_recorder_compressed](https://user-images.githubusercontent.com/2825175/29270634-f794f7ea-8121-11e7-94a1-5f461a6ecb3e.gif)
+
+
 ### Packet editor
 You can find embedded packet editor in a build/edit stream dialogs. To open Packet Editor you need to click on "Advanced mode" button in stream editor window.
 
