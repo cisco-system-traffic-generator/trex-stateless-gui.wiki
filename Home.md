@@ -117,7 +117,7 @@ Port attributes tab displays detailed port information and provides capabilities
 #### Layer mode configuration
 Now you can easily configure port in L2 or L3 mode with automatic ARP resolution. Also you can ping hosts with properly configured L3 mode. IPv6 is supported also. You can discover IPv6 neighbors and use theirs MAC in L2 configuration. Pinging IPv6 hosts works also.
 
-![Port Layer Configuration](https://cloud.githubusercontent.com/assets/2825175/25737934/93a7f344-31a4-11e7-8ca6-887be2edd4d5.png)
+![Port Layer Configuration](https://user-images.githubusercontent.com/2825175/29268895-21876212-8119-11e7-95dd-654e35555165.png)
 
 #### Hardware counters
 If you have real NIC you probably need to see hardware counters for debugging purposes or any other matters. By default non-zero counters is visible. If you need to find certain counter you can specify it's name in the filter and pin interested one and see the value despite on filter options.
