@@ -115,7 +115,7 @@ Port attributes tab displays detailed port information and provides capabilities
 ![Port Attributes](https://cloud.githubusercontent.com/assets/2825175/25737935/93aaad6e-31a4-11e7-8d27-b51b3dd3d8c2.png)
 
 #### Layer mode configuration
-Now you can easy configure port in L2 or L3 mode with automatic ARP resolution. Also you can ping hosts with properly configured L3 mode.
+Now you can easily configure port in L2 or L3 mode with automatic ARP resolution. Also you can ping hosts with properly configured L3 mode. IPv6 is supported also. You can discover IPv6 neighbors and use theirs MAC in L2 configuration. Pinging IPv6 hosts works also.
 
 ![Port Layer Configuration](https://cloud.githubusercontent.com/assets/2825175/25737934/93a7f344-31a4-11e7-8ca6-887be2edd4d5.png)
 
