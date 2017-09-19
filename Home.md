@@ -1,4 +1,4 @@
-## Trex VM/Scapy server
+## Trex server
 The fastest and easiest way to configure TRex is install it locally into VirtualBox. Here is a step by step installation instruction:
 * Install VM using this [manual](https://trex-tgn.cisco.com/trex/doc/trex_vm_manual.html)
 * Configure VM:
@@ -13,9 +13,6 @@ The fastest and easiest way to configure TRex is install it locally into Virtual
     tar -xzvf latest
 ```
 * Run TRex server: `(cd /opt/trex/v2.* ; sudo ./t-rex-64 -i )`
-
-## Scapy server
-Since version v2.14 trex-core runs scapy_server automatically on the same host, but on port 4507. 
 
 ## Trex Stateless GUI
 Download latest release from [https://github.com/cisco-system-traffic-generator/trex-stateless-gui/releases](https://github.com/cisco-system-traffic-generator/trex-stateless-gui/releases)
