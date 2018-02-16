@@ -86,6 +86,10 @@ Charts view represents graphical information about the streams and latencies.
 
 ![trex-dashboard-charts](https://cloud.githubusercontent.com/assets/11919839/25692264/6aa6983a-30cb-11e7-9d27-4729ac1dcfa5.png)
 
+You need to enable RX stats for Streams in order to see them on charts:
+![enable rx stats for stream](https://user-images.githubusercontent.com/891863/36307019-c3db7844-134c-11e8-91d4-c181bcee4a21.png)
+
+
 You can choose charts interval.
 
 ![trex-dashboard-charts-interval](https://cloud.githubusercontent.com/assets/11919839/25692260/6aa2bf12-30cb-11e7-8543-a6765843f10f.png)
