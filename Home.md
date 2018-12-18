@@ -277,13 +277,21 @@ It is easy to export parameters from simple configuration mode to Advanced(Packe
 
 ![screen shot 2016-12-16 at 12 38 23 pm](https://cloud.githubusercontent.com/assets/2825175/21252866/f60f62c8-c38c-11e6-865d-b576cca16efe.png)
 
-### TRex Daemon control
+### TRex Daemon
 
 You can find TRex Daemon dialog in menu bar. It provides ability to edit config, start and stop remote TRex, if daemon is started on TRex machine.
 
 #### Config editor 
 
+![TRex daemon config editor](https://user-images.githubusercontent.com/35273613/50143668-d2da5f80-02df-11e9-86f6-209d6897cffa.png)
 
+Based on TRex config parameters, provides convenient interface for editing TRex config. Button `Load default config` pulls default config from TRex remote machine and uploads it to the GUI.
+
+#### Start and stop TRex
+
+![Started TRex](https://user-images.githubusercontent.com/35273613/50143880-4e3c1100-02e0-11e9-9c83-c2980f045395.png)
+
+After you've configured TRex with needed parameters, you could start it using the daemon. Previewed YAML will be uploaded to TRex machine and will be used to start TRex.
 
 ## Build a Native App
 
