@@ -26,11 +26,13 @@
     + [Binary viewer](#binary-viewer)
     + [Field engine](#field-engine)
     + [Automatically import parameters from simple configuration mode](#automatically-import-parameters-from-simple-configuration-mode)
+  * [TRex Daemon](#trex-daemon)
+    + [Config editor](#config-editor)
+    + [Start and Stop TRex](#start-and-stop-trex)
 - [Build a Native App](#build-a-native-app)
 - [Building a Windows Installer and Native Application EXE](#building-a-windows-installer-and-native-application-exe)
   * [Build an EXE Installer with Inno Setup](#build-an-exe-installer-with-inno-setup)
   * [Build an MSI with WiX](#build-an-msi-with-wix)
-
 
 ## Trex server
 The fastest and easiest way to configure TRex is install it locally into VirtualBox. Here is a step by step installation instruction:
@@ -274,6 +276,14 @@ It is easy to export parameters from simple configuration mode to Advanced(Packe
 ![screen shot 2016-12-16 at 12 38 03 pm](https://cloud.githubusercontent.com/assets/2825175/21252865/f60e6e72-c38c-11e6-9970-7810615a788e.png)
 
 ![screen shot 2016-12-16 at 12 38 23 pm](https://cloud.githubusercontent.com/assets/2825175/21252866/f60f62c8-c38c-11e6-865d-b576cca16efe.png)
+
+### TRex Daemon control
+
+You can find TRex Daemon dialog in menu bar. It provides ability to edit config, start and stop remote TRex, if daemon is started on TRex machine.
+
+#### Config editor 
+
+
 
 ## Build a Native App
 
