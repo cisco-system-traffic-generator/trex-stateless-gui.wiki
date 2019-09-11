@@ -1,6 +1,8 @@
 - [Trex stateless GUI feature overview](https://github.com/cisco-system-traffic-generator/trex-stateless-gui/blob/master/README.md)
 - [Trex server](#trex-server)
 - [Trex Stateless GUI](#trex-stateless-gui)
+  * [Installation] (#installation)
+    + JRE installation (#jre-installation)
   * [Dashboard](#dashboard)
     + [Global statistics](#global-statistics)
     + [Ports statistics table](#ports-statistics-table)
@@ -54,6 +56,12 @@ The fastest and easiest way to configure TRex is install it locally into Virtual
 Download latest release from [https://github.com/cisco-system-traffic-generator/trex-stateless-gui/releases](https://github.com/cisco-system-traffic-generator/trex-stateless-gui/releases)
 
 You can use Mac/Windows installer (dmg/exe files)
+
+### Installation
+
+#### JRE installation
+
+To start TRex stateless GUI you should install Oracle JRE 8 (1.8). Please, follow this [link](https://java.com/ru/download/).
 
 ### Dashboard
 
