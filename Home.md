@@ -59,6 +59,8 @@ You can use Mac/Windows installer (dmg/exe files)
 
 ### Installation
 
+To run TRex stateless GUI you should have Java Runtime 8 installed.
+
 #### JRE installation
 
 To start TRex stateless GUI you should install Oracle JRE 8 (1.8). Please, follow this [link](https://java.com/ru/download/).
